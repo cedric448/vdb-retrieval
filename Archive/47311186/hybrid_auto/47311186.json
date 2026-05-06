@@ -1,0 +1,14 @@
+{
+  "summary": "The trade bulletin on MRVL US focuses on a 15 July insider dealing disclosure rather than a conventional broker recommendation. No publishing institution is identified in the document. It reports that Chief Financial Officer and PDMR Michael Rashkin sold 4,324 shares at $14.0711, with total sale value shown as £35,568, and that his holding fell 100% to zero after the transaction. The document assigns the trade a maximum significance score of 69 and presents the sale as the main investment-relevant update. Supporting context includes security data showing 508.2 million shares outstanding, a current price of $14.40 and market capitalization of $7.318 billion, as well as board ownership data showing executive directors held 65.0 million shares, or 12.8% of shares outstanding, while non-executive directors held 85,557 shares. The bulletin also lists earlier director sale-post-exercise transactions, a schedule of 2015 result dates, and historical financial and dividend data, including 2014 revenue of $3.4 billion, EBITDA of $441 million and EPS of 63.0 cents. No formal broker rating, target price, earnings forecast revision or explicit risk section is provided.",
+  "summary-zh": "这份关于 MRVL US 的交易简报聚焦于 7 月 15 日的一则内幕交易披露，而非传统券商推荐。文件未标明发布机构。简报称，首席财务官兼 PDMR Michael Rashkin 以每股 14.0711 美元出售 4,324 股，披露总出售金额为 35,568 英镑，交易后其持股减少 100% 至 0。文件给予该笔交易 69 的最高显著性评分，并将此次出售作为最主要的投资相关更新。配套信息包括证券概况：已发行股份 5.082 亿股、当前股价 14.40 美元、市值 73.18 亿美元；以及董事持股情况：执行董事合计持有 6,502 万股，占总股本 12.8%，非执行董事合计持有 85,557 股。简报还列示了更早的董事行权后出售记录、2015 年业绩日期安排，以及历史财务和分红数据，包括 2014 年营收 34 亿美元、EBITDA 4.41 亿美元、EPS 63.0 美分。报告未提供正式评级、目标价、盈利预测调整或明确风险提示。",
+  "events": [
+    {
+      "description": "On 15 July, MRVL US Chief Financial Officer Michael Rashkin sold 4,324 shares at $14.0711 for total disclosed proceeds of £35,568, reducing his holding by 100% to zero."
+    }
+  ],
+  "events-zh": [
+    {
+      "description": "7 月 15 日，MRVL US 首席财务官 Michael Rashkin 以每股 14.0711 美元出售 4,324 股，披露总出售金额为 35,568 英镑，持股减少 100% 至 0。"
+    }
+  ]
+}
